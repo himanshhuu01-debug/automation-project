@@ -5,6 +5,7 @@ import time
 
 # Chrome browser open karo
 driver = webdriver.Chrome()
+print("New XPath Logic Added")
 
 # Google open karo
 driver.get("https://www.google.com")
